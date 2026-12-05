@@ -29,3 +29,35 @@ From the project root:
 ```sh
 npm install
 npm start
+
+
+## `RUN_COMMANDS.md` — proposed draft
+
+```markdown
+# ShopLedger run commands
+
+Run these commands from the project root.
+
+## Check installed tools
+
+```sh
+node --version
+npm --version
+
+npm install
+
+
+## `.gitignore` — proposed update
+
+The existing file already ignores `node_modules/`, `.DS_Store`, backups, and temporary database JSON files. I propose preserving those rules and adding common local logs, coverage output, and environment files:
+
+```gitignore
+node_modules/
+.DS_Store
+*.bak
+data/*.tmp.json
+*.log
+coverage/
+.env
+.env.*
+!.env.example
